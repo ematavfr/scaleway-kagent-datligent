@@ -1,0 +1,97 @@
+# Scaleway Kagent Datligent - .gitignore
+
+# ============================================
+# Terraform
+# ============================================
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+.terraform.tfstate.backup
+crash.log
+crash.*.log
+
+# ============================================
+# Secrets & Credentials
+# ============================================
+.vault
+.vault-token
+.vault-scaleway
+.kube/
+kubeconfig
+*.kubeconfig
+scw-config.yaml
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+secrets/
+
+# ============================================
+# Kubernetes
+# ============================================
+# Secrets
+k8s-secrets/
+secrets.yaml
+
+# ============================================
+# IDEs
+# ============================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+
+# ============================================
+# OS
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+*.swp
+*.swo
+.cache/
+tmp/
+
+# ============================================
+# Mission Files
+# ============================================
+.vault-request
+.vault-report
+*-REPORT.md
+*-RAPPORT*.md
+*-STATUS.md

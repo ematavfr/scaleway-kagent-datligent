@@ -1,0 +1,19 @@
+# Scaleway Credentials Example
+# Copier ce fichier en terraform.tfvars et remplir avec vos vraies valeurs
+
+# Project ID (disponible dans Scaleway Console)
+scw_project_id = "SCWXXXXXXXXXXXXXXXXX"
+
+# Access Key (Settings > API Tokens)
+scw_access_key = "SCWXXXXXXXXXXXXXXXXX"
+
+# Secret Key (Settings > API Tokens)
+scw_secret_key = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+
+# Cluster Configuration
+cluster_name      = "kagent-datligent"
+cluster_version   = "1.29.0"
+node_type         = "PLAY2-LE-1"
+node_count        = 2
+min_node_count    = 2
+max_node_count    = 4
